@@ -1,0 +1,19 @@
+{
+  "name": "ts-oop-practice",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "task1": "node --import tsx src/task1-library/index.ts",
+    "task2": "node --import tsx src/task2-bank/index.ts",
+    "task3": "node --import tsx src/task3-payroll/index.ts",
+    "check": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "tsx": "^4.23.16",
+    "typescript": "^5.9.3",
+    "vitest": "^4.1.12"
+  }
+}
