@@ -72,15 +72,6 @@ Payroll بتحسب إجمالي المرتبات وإجمالي كل قسم وأ
 لازم يكون Node.js وnpm موجودين عندك
 التشغيل اتجرب هنا على Node.js 26
 
-افتح VS Code وافتح التيرمنال
-ادخل المجلد الداخلي اللي فيه package.json بالأمر ده
-
-```powershell
-cd C:\Users\hmada\Downloads\ts-oop-practice\ts-oop-practice
-```
-
-لو التيرمنال مفتوح بالفعل في المجلد ده كمل على الخطوة اللي بعدها
-
 ثبت المكتبات أول مرة
 
 ```powershell
